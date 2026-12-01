@@ -12,3 +12,4 @@ Dashboard widget displaying active streams from Plex, Emby, and Jellyfin media s
 <Icon>https://raw.githubusercontent.com/gthrift/activestreams-unraid/main/metadata/streams.png</Icon>
 <Project>https://github.com/gthrift/activestreams-unraid</Project>
 </Containers>
+<Deprecated>true</Deprecated>
